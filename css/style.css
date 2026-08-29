@@ -4,8 +4,7 @@
     box-sizing: border-box;
 }
 
-body {
-    width: 100vw;
+body { width: 100%; overflow-x: hidden;
     min-height: 100vh;
 }
 
@@ -14,7 +13,7 @@ body {
 #top-header {
     position: relative;
     width: 100%;
-    height: 90px;
+    min-height: 90px;
 }
 
 #top-header #menu {
@@ -49,7 +48,7 @@ body {
 #header {
     position: relative;
     width: 100%;
-    height: 100px;
+    min-height: 100px;
 }
 
 #header #menu2 {
@@ -75,10 +74,7 @@ body {
 
 /* Section One */
 
-#container-one {
-    width: 100%;
-    height: auto;
-    padding: 30px 60px;
+#container-one { width: 100%; height: auto; padding: 2rem 4rem;
 }
 
 #container-one #sub-container {
@@ -121,7 +117,7 @@ body {
 }
 
 #container-one #sub-container #left-side #content #heading-btn button {
-    padding: var(--padding);
+    min-height: 48px; min-width: 48px; padding: var(--padding);
     margin-top: var(--margin-top);
     border: var(--border);
     font-size: var(--font-size);
@@ -149,9 +145,7 @@ body {
 
 /* Section Two */
 
-.container-two {
-    height: auto;
-    padding: 25px 50px;
+.container-two { height: auto; padding: 1.5rem 3rem;
 }
 
 .container-two .sub-container2 {
@@ -171,11 +165,7 @@ body {
     margin: 32px 0px;
 }
 
-.container-two .sub-container2 .boxes .child-boxes {
-    margin: 0px 10px;
-    border-right: 1px solid #c0c0c0;
-    border-left: 1px solid #c0c0c0;
-    padding: 30px;
+.container-two .sub-container2 .boxes .child-boxes { margin: 0px 10px; border-right: 1px solid #c0c0c0; border-left: 1px solid #c0c0c0; padding: 1.5rem;
 }
 
 .container-two .sub-container2 .boxes .child-boxes i, h1, p {
@@ -188,9 +178,7 @@ body {
 
 /* Section Three */
 
-.section-three {
-    padding: 0px 25px;
-    height: auto;
+.section-three { padding: 0 1.5rem; height: auto;
 }
 
 .section-three .sub-section-three {
@@ -241,10 +229,7 @@ body {
 
 /* Section Four */
 
-.section-four {
-    height: auto;
-    width: auto;
-    padding: 30px 30px;
+.section-four { height: auto; width: auto; padding: 2rem;
 }
 
 .section-four .sub-container-four {
@@ -307,10 +292,7 @@ body {
 
 /* Section Five */
 
-.section-five {
-    height: auto;
-    background-color: #F9F9F9;
-    padding: 30px 60px;
+.section-five { height: auto; background-color: #F9F9F9; padding: 2rem 4rem;
 }
 
 .section-five .sub-section-five {
@@ -335,9 +317,7 @@ body {
     font-style: italic;
 }
 
-.section-five .sub-section-five .section-five__content #input {
-    position: relative;
-    width: 500px;
+.section-five .sub-section-five .section-five__content #input { position: relative; width: 100%; max-width: 500px;
     height: 60px;
     display: block;
     margin: auto;
@@ -389,9 +369,7 @@ body {
 
 /* Section Six */
 
-.section-six {
-    height: 600px;
-    padding: 40px;
+.section-six { min-height: 600px; padding: 2.5rem;
 }
 
 .section-six .sub-section-six {
@@ -407,13 +385,7 @@ body {
     height: 100%;
 }
 
-.section-six .sub-section-six .sides .left-side {
-    height: 100%;
-    width: 50%;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 0px 80px 0px 40px;
+.section-six .sub-section-six .sides .left-side { height: 100%; width: 50%; display: flex; flex-direction: column; justify-content: center; padding: 0 5rem 0 2.5rem;
 }
 
 .section-six .sub-section-six .sides .left-side h1 {
@@ -450,7 +422,7 @@ body {
 @media (max-width: 1320px) {
 
     #container-one #sub-container #left-side #content #heading-btn button {
-        padding: 14px 25px;
+        min-height: 48px; min-width: 48px; padding: 14px 25px;
         font-size: 0.8rem;
     }
 
@@ -599,7 +571,7 @@ body {
 
     #container-one #sub-container #left-side #content #heading-btn button {
         margin-top: 10px;
-        padding: 10px 20px;
+        min-height: 48px; min-width: 48px; padding: 10px 20px;
     }
 
     #container-one #sub-container #left-side #content p {
@@ -770,7 +742,7 @@ body {
     }
 
     #container-one #sub-container #left-side #content #heading-btn button {
-        padding: 10px 12px;
+        min-height: 48px; min-width: 48px; padding: 10px 12px;
     }
 
     #container-one #sub-container #left-side #content p {
@@ -904,7 +876,7 @@ body {
     }
 
     #container-one #sub-container #left-side #content #heading-btn button {
-        padding: 8px 10px;
+        min-height: 48px; min-width: 48px; padding: 8px 10px;
         font-size: 0.7rem;
     }
 
@@ -943,7 +915,7 @@ body {
 
     .section-four-boxes .child-box img {
         width: auto;
-        height: 100px;
+        min-height: 100px;
         margin: 0px 5px;
     }
 
@@ -977,3 +949,5 @@ body {
         padding: 10px 20px;
     }
 }
+
+
