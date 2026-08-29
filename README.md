@@ -27,8 +27,6 @@ https://avion-furniture.vercel.app/
 - 📱 **Fully Responsive Design** (using CSS Flexbox)
 - 🔍 **SEO Optimized** (title tags, meta tags, SEO-friendly structure)
 - ⚡ **Performance Optimized**
-  - Separate folders for original and optimized versions
-  - Minified HTML & CSS for improved loading speed
 - 🌐 Deployed on **Vercel**
 - 📂 Clean folder structure
 - 🔁 Proper version control with **Git**
@@ -52,12 +50,23 @@ The website is accessible directly via the Vercel deployment link and does not r
 
 ## 📂 Folder Structure
 
-The project includes:
-
-- **Original Version Folder** – Contains normal development code  
-- **Optimized Version Folder** – Contains minified HTML and CSS for performance improvement  
-
-This demonstrates practical understanding of **performance optimization techniques**.
+```
+Avion-Furniture/
+├── .gitignore
+├── assets/
+│   └── images/
+│       ├── bedroom.webp
+│       ├── chair.webp
+│       ├── chair-2.webp
+│       ├── cups.webp
+│       ├── jar.webp
+│       ├── lamp.webp
+│       └── sofa.webp
+├── css/
+│   └── style.css
+├── index.html
+└── README.md
+```
 
 ---
 
